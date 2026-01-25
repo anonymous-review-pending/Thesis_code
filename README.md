@@ -1,4 +1,4 @@
-# Thesis_code - Binary Time Series Analysis Pipeline
+# Thesis code - Binary Time Series Analysis Pipeline
 
 A modular Python pipeline for analysing binary time series data through feature selection, clustering, and Automatic Lifestate Identification.
 

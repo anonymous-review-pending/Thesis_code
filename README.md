@@ -82,8 +82,7 @@ segmentations = pipeline.segment_clusters(
     classes_lower=2,
     classes_upper=8,
     min_size=5,
-    filter_threshold=1,
-    merge_similar_models=True
+    filter_threshold=1
 )
 ```
 
